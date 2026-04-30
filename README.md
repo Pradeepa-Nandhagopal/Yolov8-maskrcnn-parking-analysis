@@ -1,6 +1,4 @@
-# Yolov8-maskrcnn-parking-analysis
-This project is designed for Parking Space Detection, utilizing two distinct computer vision models: YOLOv8 and Mask R-CNN. Its primary goal is to effectively identify vehicles and determine the occupancy status of predefined parking spaces within video streams.
-
+%%writefile README.md
 # Parking Space Detection with YOLOv8 and Mask R-CNN
 
 This repository contains implementations for detecting free parking spaces using two different object detection models: YOLOv8 and Mask R-CNN.
@@ -66,4 +64,3 @@ Uses `torchvision`'s pre-trained Mask R-CNN with a ResNet50-FPN backbone. It als
 ## Colab Notebook Setup
 
 If you are running this in a Google Colab notebook, the initial setup cells (for installing dependencies and creating dummy files) handle the prerequisites directly in the notebook environment. The functions `run_yolov8_parking_detection` and `run_maskrcnn_parking_detection` can be called directly after their definitions.
-**

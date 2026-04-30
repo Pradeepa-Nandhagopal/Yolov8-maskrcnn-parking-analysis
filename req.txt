@@ -1,0 +1,7 @@
+%%writefile requirements.txt
+ultralytics==8.0.196
+opencv-python
+pandas
+numpy
+torch
+torchvision
